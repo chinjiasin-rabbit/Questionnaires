@@ -1,4 +1,7 @@
- 
-# Build artifacts and large files 
-Questionnaires/release/ 
 node_modules/ 
+Questionnaires/release/ 
+dist/ 
+build/ 
+*.exe 
+*.app 
+*.asar 
