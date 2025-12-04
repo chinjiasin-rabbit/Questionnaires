@@ -1,0 +1,9 @@
+Questionnaires/release/*.exegit filter=lfs diff=lfs merge=lfs -text
+lfs filter=lfs diff=lfs merge=lfs -text
+track filter=lfs diff=lfs merge=lfs -text
+Questionnaires/release/win-unpacked/*.exegit filter=lfs diff=lfs merge=lfs -text
+Questionnaires/release/win-unpacked/resources/*.asargit filter=lfs diff=lfs merge=lfs -text
+node_modules/electron/dist/electron.exe filter=lfs diff=lfs merge=lfs -text
+Questionnaires/release/*.exe filter=lfs diff=lfs merge=lfs -text
+Questionnaires/release/win-unpacked/*.exe filter=lfs diff=lfs merge=lfs -text
+Questionnaires/release/win-unpacked/resources/*.asar filter=lfs diff=lfs merge=lfs -text

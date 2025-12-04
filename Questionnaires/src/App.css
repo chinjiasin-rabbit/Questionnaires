@@ -1,0 +1,433 @@
+/* ==============================================
+   🌞 GLOBAL LIGHT MODE SETTINGS
+   ============================================== */
+html,
+body,
+.page,
+.box-container,
+.result,
+#mermaidContainer {
+  color-scheme: light;
+  color: #000 !important;
+}
+
+/* ==============================================
+   🧭 BASE PAGE LAYOUT
+   ============================================== */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: url("./assets/technologypic.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #000 !important;
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  background-color: #f5f5f5;
+}
+
+/* ==============================================
+   🏷️ LOGO
+   ============================================== */
+.app-logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  height: 60px;
+  width: auto;
+  z-index: 10;
+}
+
+/* ==============================================
+   📦 FORM & CONTENT CONTAINERS
+   ============================================== */
+.form-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.box-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  min-height: 600px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: #000 !important;
+}
+
+.box-container.complex-question {
+  min-height: 800px;
+}
+
+.question-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+/* ==============================================
+   📝 TEXT STYLING
+   ============================================== */
+.box-container h3 {
+  margin: 0 0 25px 0;
+  color: #333;
+  font-size: 2rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.box-container p,
+.box-container div,
+.box-container span {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.instruction-text {
+  font-size: 1.1rem;
+  color: #dc3545;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* ==============================================
+   🔤 INPUT FIELDS
+   ============================================== */
+.box-container input[type="text"] {
+  padding: 20px;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  font-size: 22px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.box-container input[type="text"]:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.box-container input[type="text"]::placeholder {
+  color: #999;
+  font-size: 20px;
+}
+
+/* ==============================================
+   🔘 RADIO & CHECKBOXES
+   ============================================== */
+.box-container input[type="radio"],
+.box-container input[type="checkbox"] {
+  margin-right: 12px;
+  transform: scale(1.4);
+}
+
+.box-container label {
+  display: block;
+  margin-bottom: 15px;
+  cursor: pointer;
+  padding: 10px 0;
+  font-size: 1.3rem;
+}
+
+/* ==============================================
+   🧮 BUTTONS
+   ============================================== */
+.submit-button,
+.nav-button,
+.result.download {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 8px;
+  min-width: 140px;
+  color: #fff;
+}
+
+/* Button Colors */
+.submit-button {
+  background-color: #28a745;
+}
+.submit-button:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.nav-button.back {
+  background-color: #dc3545;
+}
+.nav-button.back:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.nav-button.next {
+  background-color: #007bff;
+}
+.nav-button.next:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.result.download {
+  background-color: #17a2b8;
+}
+.result.download:hover {
+  background-color: #138496;
+  transform: translateY(-2px);
+}
+
+/* ==============================================
+   📊 RESULTS CONTAINER
+   ============================================== */
+.result {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  box-sizing: border-box;
+  color: #000 !important;
+}
+
+.result h2 {
+  margin: 0 0 25px;
+  color: #333;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+/* ==============================================
+   📈 MERMAID CONTAINER
+   ============================================== */
+#mermaidContainer {
+  border: 2px solid #e6e6e6;
+  padding: 30px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  overflow: auto;
+  min-height: 600px;
+  margin-bottom: 20px;
+  color: #000 !important;
+}
+
+#mermaidContainer svg {
+  width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+/* ==============================================
+   🧩 MERMAID NODE FIX (scrollable ONLY for user input text boxes)
+   ============================================== */
+
+/* Ensure all node shapes allow overflow */
+#mermaidContainer .node rect,
+#mermaidContainer .node polygon,
+#mermaidContainer .node circle,
+#mermaidContainer .node ellipse {
+  overflow: visible !important;
+}
+
+/* Default: all labels are normal (no scroll) */
+#mermaidContainer .node .nodeLabel {
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  text-align: left !important;
+  line-height: 1.4 !important;
+  overflow: visible !important;
+}
+
+/* ONLY make nodes with long user input scrollable - target by foreignObject width */
+#mermaidContainer foreignObject[width="240"] .nodeLabel,
+#mermaidContainer foreignObject[width="280"] .nodeLabel,
+#mermaidContainer foreignObject[width="320"] .nodeLabel {
+  max-height: 80px !important;
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  display: block !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+}
+
+/* Smooth scrollbar for scrollable boxes */
+#mermaidContainer foreignObject .nodeLabel::-webkit-scrollbar {
+  width: 6px;
+}
+
+#mermaidContainer foreignObject .nodeLabel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+#mermaidContainer foreignObject .nodeLabel::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 3px;
+}
+
+#mermaidContainer foreignObject .nodeLabel::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+/* ==============================================
+   🎛️ BUTTON CONTAINER
+   ============================================== */
+.button-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* ==============================================
+   📱 RESPONSIVENESS
+   ============================================== */
+@media (max-width: 768px) {
+  .page {
+    padding: 15px;
+  }
+
+  .form-container {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .box-container {
+    padding: 25px 20px;
+    min-height: 500px;
+  }
+
+  .box-container h3 {
+    font-size: 1.6rem;
+  }
+
+  .box-container input[type="text"] {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  .box-container label {
+    font-size: 1.1rem;
+  }
+
+  .submit-button,
+  .nav-button,
+  .result.download {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .app-logo {
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 10px;
+  }
+
+  .box-container {
+    padding: 20px 15px;
+    min-height: 450px;
+  }
+
+  .box-container h3 {
+    font-size: 1.4rem;
+  }
+
+  .box-container label {
+    font-size: 1rem;
+  }
+
+  .submit-button,
+  .nav-button,
+  .result.download {
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .app-logo {
+    height: 45px;
+  }
+}
+
+/* ==============================================
+   ⚙️ UTILITIES
+   ============================================== */
+.text-center {
+  text-align: center;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+/* ==============================================
+   🔔 SAFE NOTIFICATION STYLING
+   ============================================== */
+.notification {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffeeba;
+  color: #856404;
+  padding: 12px 25px;
+  border: 1px solid #ffe58f;
+  border-radius: 8px;
+  font-size: 1rem;
+  z-index: 9999;
+  pointer-events: none;
+  animation: fadeOut 2.5s ease forwards;
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
